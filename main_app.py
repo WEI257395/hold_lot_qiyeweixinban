@@ -22,7 +22,7 @@ DB_CONFIG = {
     'password': 'master',
     'dsn': '10.20.20.130:1521/report'
 }
-WECOM_WEBHOOK_URL = 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=f6a4a592-512e-4f9d-9944-70ced7e6dfd8'
+WECOM_WEBHOOK_URL = 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=900a7f26-3c02-48f5-aa2f-68d0cbc62584'
 STATE_FILE = 'notified_lots.json'
 CHECK_INTERVAL_SECONDS = 300  # 5分钟
 
